@@ -14,7 +14,6 @@ click through the manual to see how we built the "sturdy-stitch" system:
 * **[technical-stitching](https://github.com/lolilovess/cream/wiki/technichal%E2%80%90stitching)**: the nerdy stuff about how we hijacked the blue theme.
 * **[black-and-white-integrity](https://github.com/lolilovess/cream/wiki/black%E2%80%90and%E2%80%90white%E2%80%90integrity)**: how i protected my character's aesthetic.
 * **[installation-for-dummies](https://github.com/lolilovess/cream/wiki/installation%E2%80%90for%E2%80%90dummies)**: how to install this without breaking your computer.
-* **[the-crochet-manifesto]**: why handmade code is better than corporate code.
 
 ---
 handmade with love. stay carefree. 🏁✨
