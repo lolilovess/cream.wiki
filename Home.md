@@ -10,7 +10,7 @@ hi!! 👋 i'm **loli**. i have *love* and i spend my time crocheting and making 
 ## 📖 The Knowledge Base
 click through the manual to see how we built the "sturdy-stitch" system:
 
-* **[[the-chronicles-of-despair]]**: a history of our epic fails and technical tears.
+* **[the-chronicles-of-despair](https://github.com/lolilovess/cream/wiki/the%E2%80%90chronicles%E2%80%90of%E2%80%90despair)**: a history of our epic fails and technical tears.
 * **[[technical-stitching]]**: the nerdy stuff about how we hijacked the blue theme.
 * **[[black-and-white-integrity]]**: how i protected my character's aesthetic.
 * **[[installation-for-dummies]]**: how to install this without breaking your computer.
