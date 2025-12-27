@@ -1,7 +1,7 @@
 # 🍦 Welcome to the Cream-Verse 🧶
 ### "If it’s pointy, it’s wrong."
 
-hi!! 👋 i'm **loli**. i have 38.6m+ and i spend my time crocheting and making sure discord doesn't look like trash.
+hi!! 👋 i'm **loli**. i have *love* and i spend my time crocheting and making sure discord doesn't look like trash.
 
 **cream** is a high-tier, handmade ivory theme built for people who hate #ffffff white but love bold **comic sans**. it was born from pure frustration while sitting on a plane, realizing that default themes have zero soul.
 
