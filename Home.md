@@ -11,7 +11,7 @@ hi!! 👋 i'm **loli**. i have *love* and i spend my time crocheting and making 
 click through the manual to see how we built the "sturdy-stitch" system:
 
 * **[the-chronicles-of-despair](https://github.com/lolilovess/cream/wiki/the%E2%80%90chronicles%E2%80%90of%E2%80%90despair)**: a history of our epic fails and technical tears.
-* **[[technical-stitching]]**: the nerdy stuff about how we hijacked the blue theme.
+* **[[technical-stitching]](https://github.com/lolilovess/cream/wiki/technichal%E2%80%90stitching)**: the nerdy stuff about how we hijacked the blue theme.
 * **[[black-and-white-integrity]]**: how i protected my character's aesthetic.
 * **[[installation-for-dummies]]**: how to install this without breaking your computer.
 * **[[the-crochet-manifesto]]**: why handmade code is better than corporate code.
